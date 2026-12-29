@@ -15,5 +15,42 @@
     "primaryButtonHref",
     "features"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "backgroundImage": "assets/hero.jpg",
+    "backgroundAlt": "Certified FixCraft technician inspecting HVAC condenser line with precision gauges",
+    "videoPoster": "assets/hero.jpg",
+    "headingLine1": "Fast Reliable",
+    "headingLine2Prefix": "Repairs Made",
+    "headingHighlight": "Right",
+    "descriptionLine1": "Certified home, appliance, and device repair specialists.",
+    "descriptionLine2": "Same-day service, honest upfront pricing.",
+    "primaryButton": "Book a Repair",
+    "primaryButtonHref": "/#contact",
+    "videoButton": "Watch Video",
+    "videoModalTitle": "FixCraft — Fast Reliable Repairs Made Right",
+    "videoModalCloseLabel": "Close video modal",
+    "videoModalDescription": "See how our certified technicians diagnose issues accurately, use genuine parts, and back every repair with a 90-day warranty.",
+    "features": [
+      {
+        "icon": "shield",
+        "line1": "Certified &",
+        "line2": "Background-Checked"
+      },
+      {
+        "icon": "roller",
+        "line1": "Genuine Spare",
+        "line2": "Parts Warranty"
+      },
+      {
+        "icon": "clock",
+        "line1": "Same-Day",
+        "line2": "Doorstep Service"
+      },
+      {
+        "icon": "home",
+        "line1": "90-Day Repair",
+        "line2": "Guarantee"
+      }
+    ]
+  }
 }

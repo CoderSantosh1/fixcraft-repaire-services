@@ -10,5 +10,35 @@
     "button",
     "buttonHref"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "logo": "assets/logo.svg",
+    "image": "assets/logo.svg",
+    "logoImage": "assets/logo.svg",
+    "logoAlt": "FixCraft",
+    "links": [
+      {
+        "href": "/",
+        "name": "Home",
+        "active": true
+      },
+      {
+        "href": "/#about",
+        "name": "About"
+      },
+      {
+        "href": "/#services",
+        "name": "Services"
+      },
+      {
+        "href": "/#gallery",
+        "name": "Gallery"
+      },
+      {
+        "href": "/#testimonial",
+        "name": "Reviews"
+      }
+    ],
+    "button": "Book Repair",
+    "buttonHref": "/#contact"
+  }
 }

@@ -23,5 +23,58 @@
     "secondaryButton",
     "secondaryButtonHref"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "eyebrow": "About FixCraft",
+    "headingPrefix": "Built on Precision and",
+    "headingHighlight": "Trust",
+    "headingSuffix": "for Every Home",
+    "description": "At FixCraft, we know a broken appliance or faulty circuit disrupts your entire day. For over a decade, our certified technicians have paired accurate diagnostics with genuine replacement parts and clean, punctual doorstep service.",
+    "secondaryDescription": "From kitchen appliances and HVAC systems to electrical panels and smart locks, we explain the issue clearly before turning a single wrench.",
+    "image": "assets/about.jpg",
+    "imageAlt": "FixCraft technician performing precision circuit board soldering repair at a workbench",
+    "experienceNumber": "14+",
+    "experienceLabel": "Years of Repair Excellence",
+    "badgeTitle": "Diagnostic Pro Lab",
+    "badgeSubtitle": "OEM parts & 90-day warranty",
+    "highlights": [
+      {
+        "icon": "palette",
+        "title": "Upfront Flat Diagnostics",
+        "description": "Clear written estimate approved before any repair work starts."
+      },
+      {
+        "icon": "brush",
+        "title": "Clean Toolset Protocol",
+        "description": "Shoe covers, floor mats, and spotless cleanup after every visit."
+      },
+      {
+        "icon": "award",
+        "title": "90-Day Work Warranty",
+        "description": "Every labor and genuine part replacement is covered for 90 days."
+      },
+      {
+        "icon": "sparkles",
+        "title": "Same-Day Dispatch",
+        "description": "Rapid technician arrival windows tailored around your schedule."
+      }
+    ],
+    "stats": [
+      {
+        "label": "Repairs Completed",
+        "value": "8,400+"
+      },
+      {
+        "label": "First-Visit Fix Rate",
+        "value": "96%"
+      },
+      {
+        "label": "Certified Techs",
+        "value": "65+"
+      }
+    ],
+    "primaryButton": "Get a Free Quote",
+    "primaryButtonHref": "/#contact",
+    "secondaryButton": "Explore Services",
+    "secondaryButtonHref": "/#services"
+  }
 }

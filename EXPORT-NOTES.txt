@@ -7,6 +7,7 @@ Fonts: Space Grotesk (headings), Plus Jakarta Sans (body), Oswald (condensed dis
 Colors: Deep Forest Teal (#0F766E / #0B4F4A) + Safety Orange (#F97316) + Charcoal Slate (#0F172A)
 
 Assets stored locally under assets/:
+- preview.jpg (theme inventory preview image)
 - logo.svg
 - hero.png
 - about.png

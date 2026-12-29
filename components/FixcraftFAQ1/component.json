@@ -15,5 +15,52 @@
     "supportButton",
     "supportButtonHref"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "eyebrow": "Common Questions",
+    "headingPrefix": "Answers Before You",
+    "headingHighlight": "Book",
+    "headingSuffix": "a Visit",
+    "description": "Everything homeowners and business owners ask before scheduling a technician, from diagnostics and parts warranty to turnaround times and pricing.",
+    "supportTitle": "Still have a question?",
+    "supportDescription": "Tell us what needs fixing and a FixCraft coordinator will reply promptly with clear answers.",
+    "supportButton": "Talk to Our Team",
+    "supportButtonHref": "/#contact",
+    "items": [
+      {
+        "id": "fixcraft-faq-same-day",
+        "question": "How quickly can a technician arrive?",
+        "answer": "For most appliance, plumbing, electrical, and AC issues, we offer same-day or next-morning arrival windows. You receive a live confirmation text with your technician's name and arrival time."
+      },
+      {
+        "id": "fixcraft-faq-pricing",
+        "question": "How does your pricing and estimate work?",
+        "answer": "After a quick on-site diagnostic, your technician shares an itemized flat-rate quote covering labor and any required parts. We never start repair work without your clear approval—no hidden charges."
+      },
+      {
+        "id": "fixcraft-faq-warranty",
+        "question": "Do repairs come with a warranty?",
+        "answer": "Yes. Every repair is backed by our 90-day workmanship and genuine parts warranty. If the same issue returns within the warranty window, we come back and make it right at no extra cost."
+      },
+      {
+        "id": "fixcraft-faq-parts",
+        "question": "Do you use genuine replacement parts?",
+        "answer": "Always. Our service vans carry high-quality OEM and manufacturer-approved replacement parts for major brands, allowing us to finish 96% of repairs on the very first visit."
+      },
+      {
+        "id": "fixcraft-faq-safety",
+        "question": "Are your technicians licensed and verified?",
+        "answer": "Every FixCraft technician is background-checked, insured, and certified in their trade. They arrive in uniform, wear shoe covers, and clean the work area before wrapping up."
+      },
+      {
+        "id": "fixcraft-faq-brands",
+        "question": "Which appliance and device brands do you service?",
+        "answer": "We service all major home appliance, HVAC, electrical, and electronics brands including LG, Samsung, Whirlpool, Bosch, Daikin, Carrier, Apple, Dell, and more."
+      },
+      {
+        "id": "fixcraft-faq-commercial",
+        "question": "Do you handle office and commercial maintenance?",
+        "answer": "Absolutely. We support offices, cafes, clinics, and retail spaces with scheduled preventive maintenance as well as evening and weekend emergency repairs."
+      }
+    ]
+  }
 }

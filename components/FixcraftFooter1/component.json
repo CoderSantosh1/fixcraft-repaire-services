@@ -16,5 +16,150 @@
     "socialTitle",
     "social"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "logo": "assets/logo.svg",
+    "image": "assets/logo.svg",
+    "logoImage": "assets/logo.svg",
+    "logoAlt": "FixCraft",
+    "logoHref": "/",
+    "tagline": "Fast Reliable Repairs Made Right",
+    "description": "Certified home, appliance, electrical, plumbing, and device repairing services backed by a 90-day warranty.",
+    "cta": {
+      "headingPrefix": "Ready to Get Your",
+      "headingHighlight": "Repairs",
+      "headingSuffix": "Done Right?",
+      "description": "Schedule a same-day diagnostic visit and approve your flat estimate upfront.",
+      "primaryButton": "Get a Free Quote",
+      "primaryButtonHref": "/contact",
+      "secondaryButton": "Book a Repair",
+      "secondaryButtonHref": "/book-a-service"
+    },
+    "columns": [
+      {
+        "title": "Quick Links",
+        "links": [
+          {
+            "href": "/",
+            "name": "Home"
+          },
+          {
+            "href": "/#services",
+            "name": "Services"
+          },
+          {
+            "href": "/#gallery",
+            "name": "Gallery"
+          },
+          {
+            "href": "/#testimonial",
+            "name": "Reviews"
+          },
+          {
+            "href": "/#about",
+            "name": "About"
+          },
+          {
+            "href": "/#contact",
+            "name": "Contact"
+          }
+        ]
+      },
+      {
+        "title": "Repair Services",
+        "links": [
+          {
+            "href": "/#services",
+            "name": "Appliance Repair"
+          },
+          {
+            "href": "/#services",
+            "name": "AC & HVAC Repair"
+          },
+          {
+            "href": "/#services",
+            "name": "Electrical & Wiring"
+          },
+          {
+            "href": "/#services",
+            "name": "Plumbing & Leak Fix"
+          },
+          {
+            "href": "/#services",
+            "name": "Electronics & Devices"
+          },
+          {
+            "href": "/#services",
+            "name": "Hardware & Smart Locks"
+          }
+        ]
+      }
+    ],
+    "contactTitle": "Get in Touch",
+    "contact": [
+      {
+        "href": "tel:+18005550199",
+        "icon": "phone",
+        "label": "Call dispatch",
+        "value": "+1 (800) 555-0199"
+      },
+      {
+        "href": "mailto:support@fixcraft.example",
+        "icon": "mail",
+        "label": "Email us",
+        "value": "support@fixcraft.example"
+      },
+      {
+        "icon": "pin",
+        "label": "Service hub",
+        "value": "410 Foundry Avenue, Unit 12"
+      },
+      {
+        "icon": "clock",
+        "label": "Working hours",
+        "value": "Mon – Sun, 7:00 AM – 9:00 PM"
+      }
+    ],
+    "socialTitle": "Follow us",
+    "social": [
+      {
+        "href": "https://www.instagram.com",
+        "icon": "instagram",
+        "name": "Instagram"
+      },
+      {
+        "href": "https://www.facebook.com",
+        "icon": "facebook",
+        "name": "Facebook"
+      },
+      {
+        "href": "https://www.pinterest.com",
+        "icon": "pinterest",
+        "name": "Pinterest"
+      },
+      {
+        "href": "https://www.youtube.com",
+        "icon": "youtube",
+        "name": "YouTube"
+      }
+    ],
+    "bottomBar": {
+      "links": [
+        {
+          "href": "",
+          "name": ""
+        },
+        {
+          "href": "",
+          "name": ""
+        }
+      ],
+      "copyright": "© 2026 FixCraft. All rights reserved.",
+      "poweredBy": {
+        "href": "https://lestow.com",
+        "name": "Lestow",
+        "prefix": "Powered by"
+      },
+      "backToTopLabel": "Back to top"
+    }
+  }
 }

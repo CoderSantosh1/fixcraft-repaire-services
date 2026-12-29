@@ -17,5 +17,110 @@
     "ctaSecondaryButton",
     "ctaSecondaryButtonHref"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "eyebrow": "Our Services",
+    "headingPrefix": "Expert Repair",
+    "headingHighlight": "Solutions",
+    "headingSuffix": "for Every System",
+    "description": "Whether fixing a leaking pipe or restoring a malfunctioning AC unit, our licensed technicians bring the right tools, genuine parts, and clean workmanship.",
+    "ctaHeading": "Not sure which repair service you need?",
+    "ctaDescription": "Book a quick diagnostic visit and receive a clear, itemized quote before any work begins.",
+    "ctaButton": "Get a Free Quote",
+    "ctaButtonHref": "/#contact",
+    "ctaSecondaryButton": "Book a Repair",
+    "ctaSecondaryButtonHref": "/#contact",
+    "items": [
+      {
+        "tag": "Most Popular",
+        "href": "/#contact",
+        "icon": "interior",
+        "image": "assets/service-1.jpg",
+        "imageAlt": "Precision wrenches and repair tools organized in an orange toolbox",
+        "detail": "Same-day visit · Genuine OEM parts",
+        "title": "Appliance Repair",
+        "points": [
+          "Washers, dryers, fridges & ovens",
+          "OEM replacement parts with warranty"
+        ],
+        "featured": true,
+        "linkText": "Book Appliance Repair",
+        "description": "Fast diagnostics and durable repairs for refrigerators, washing machines, dishwashers, ovens, and microwaves across all major brands."
+      },
+      {
+        "tag": "Climate Care",
+        "href": "/#contact",
+        "icon": "exterior",
+        "image": "assets/service-2.jpg",
+        "imageAlt": "HVAC technician servicing outdoor air conditioner unit with gauge manifold",
+        "detail": "2–4 hrs service · Gas & filter check",
+        "title": "AC & HVAC Repair",
+        "points": [
+          "Cooling checks & refrigerant recharge",
+          "Coil cleaning & thermostat tuning"
+        ],
+        "linkText": "Book AC Repair",
+        "description": "Restore peak cooling and airflow with expert compressor repair, leak detection, coil servicing, and smart thermostat calibration."
+      },
+      {
+        "tag": "Safety First",
+        "href": "/#contact",
+        "icon": "commercial",
+        "image": "assets/service-3.jpg",
+        "imageAlt": "Licensed electrician testing breaker panel circuits with digital multimeter",
+        "detail": "Licensed techs · Code-compliant work",
+        "title": "Electrical & Wiring",
+        "points": [
+          "Breaker panels, outlets & lighting",
+          "Short-circuit tracing & load balancing"
+        ],
+        "linkText": "Request Electrician",
+        "description": "Safe, code-compliant troubleshooting for tripping breakers, faulty switches, ceiling fans, surge protection, and home rewiring."
+      },
+      {
+        "tag": "Rapid Response",
+        "href": "/#contact",
+        "icon": "cabinet",
+        "image": "assets/service-4.jpg",
+        "imageAlt": "Chrome kitchen faucet close-up during leak inspection",
+        "detail": "Emergency slots · Leak-free test",
+        "title": "Plumbing & Leak Fix",
+        "points": [
+          "Faucets, valves, drains & water heaters",
+          "Pressure-tested pipe sealing"
+        ],
+        "linkText": "Book Plumber",
+        "description": "Stop drips, clogs, and hidden leaks fast with dependable faucet replacement, pipe repair, drain clearing, and heater servicing."
+      },
+      {
+        "tag": "Micro-Lab",
+        "href": "/#contact",
+        "icon": "color",
+        "image": "assets/service-5.jpg",
+        "imageAlt": "Technician repairing a disassembled smartphone motherboard at workbench",
+        "detail": "Same-day fix · Data-safe repair",
+        "title": "Electronics & Devices",
+        "points": [
+          "Screens, batteries & charging ports",
+          "Board-level micro-soldering diagnostics"
+        ],
+        "linkText": "Repair My Device",
+        "description": "Precision screen, battery, and motherboard repairs for smartphones, tablets, laptops, and home entertainment electronics."
+      },
+      {
+        "tag": "Smart Upgrades",
+        "href": "/#contact",
+        "icon": "texture",
+        "image": "assets/service-6.jpg",
+        "imageAlt": "Technician tightening door lock hardware using cordless drill",
+        "detail": "1–2 hrs install · Clean finish",
+        "title": "Hardware & Smart Locks",
+        "points": [
+          "Door locks, hinges & cabinet alignment",
+          "Smart lock & doorbell setup"
+        ],
+        "linkText": "Book Handyman",
+        "description": "Sturdy door hardware adjustments, hinge repairs, shelf mounting, and seamless smart lock or video doorbell installations."
+      }
+    ]
+  }
 }

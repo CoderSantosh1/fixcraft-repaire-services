@@ -17,5 +17,73 @@
     "secondaryButtonHref",
     "items"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "eyebrow": "Recent Work",
+    "headingPrefix": "Repairs Done",
+    "headingHighlight": "Right",
+    "headingSuffix": "Every Time",
+    "description": "Browse recent residential and commercial repairs completed by our certified crews with genuine parts and spotless cleanup.",
+    "viewProjectLabel": "View Repair",
+    "closeModalLabel": "Close repair preview",
+    "prevModalLabel": "Previous repair",
+    "nextModalLabel": "Next repair",
+    "secondaryButton": "View Full Gallery",
+    "secondaryButtonHref": "/gallery",
+    "items": [
+      {
+        "tag": "Most Popular",
+        "href": "/#contact",
+        "image": "assets/service-1.jpg",
+        "title": "Appliance Repair",
+        "imageAlt": "Appliance repair toolkit ready for home service",
+        "linkText": "Book Appliance Repair",
+        "description": "Fast diagnostics and durable repairs for refrigerators, washing machines, dishwashers, ovens, and microwaves."
+      },
+      {
+        "tag": "Climate Care",
+        "href": "/#contact",
+        "image": "assets/service-2.jpg",
+        "title": "AC & HVAC Repair",
+        "imageAlt": "HVAC technician checking outdoor condenser pressure",
+        "linkText": "Book AC Repair",
+        "description": "Compressor checks, refrigerant recharge, coil cleaning, and thermostat calibration for efficient cooling."
+      },
+      {
+        "tag": "Safety First",
+        "href": "/#contact",
+        "image": "assets/service-3.jpg",
+        "title": "Electrical & Wiring",
+        "imageAlt": "Electrician testing residential breaker box",
+        "linkText": "Request Electrician",
+        "description": "Code-compliant troubleshooting for tripping breakers, outlets, lighting circuits, and surge protection."
+      },
+      {
+        "tag": "Rapid Response",
+        "href": "/#contact",
+        "image": "assets/service-4.jpg",
+        "title": "Plumbing & Leak Fix",
+        "imageAlt": "Dripping chrome faucet before plumbing repair",
+        "linkText": "Book Plumber",
+        "description": "Faucet replacement, pipe sealing, drain clearing, and water heater servicing tested under full pressure."
+      },
+      {
+        "tag": "Micro-Lab",
+        "href": "/#contact",
+        "image": "assets/service-5.jpg",
+        "title": "Electronics & Devices",
+        "imageAlt": "Smartphone motherboard micro-repair",
+        "linkText": "Repair My Device",
+        "description": "Precision screen, battery, and motherboard repairs for smartphones, tablets, and laptops."
+      },
+      {
+        "tag": "Smart Upgrades",
+        "href": "/#contact",
+        "image": "assets/service-6.jpg",
+        "title": "Hardware & Smart Locks",
+        "imageAlt": "Cordless drill installing door lock hardware",
+        "linkText": "Book Handyman",
+        "description": "Door lock replacements, hinge alignments, fixture mounting, and smart security installations."
+      }
+    ]
+  }
 }

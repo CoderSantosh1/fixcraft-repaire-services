@@ -92,7 +92,7 @@ const SWATCHES: Swatch[] = [
 ];
 
 /**
- * Painting facts for each service type, shown as small chips on the colour panel.
+ * Repair facts for each service type, shown as small chips on the detail panel.
  * Separate facts with "·". To override one, add a `detail: "..."` string to a service
  * in content.json.
  */
@@ -116,14 +116,13 @@ function IconSvg({ children }: { children: ReactNode }) {
 function InteriorIcon() {
   return (
     <IconSvg>
-      <rect x="4" y="4" width="13" height="5" rx="1.5" stroke="currentColor" strokeWidth="1.6" />
       <path
-        d="M17 6.5h2.2a1.3 1.3 0 0 1 1.3 1.3v2.4a1.3 1.3 0 0 1-1.3 1.3H11.8a1.3 1.3 0 0 0-1.3 1.3V15"
+        d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"
         stroke="currentColor"
-        strokeWidth="1.6"
+        strokeWidth="1.7"
         strokeLinecap="round"
+        strokeLinejoin="round"
       />
-      <rect x="8.5" y="15" width="4" height="5.5" rx="1.2" stroke="currentColor" strokeWidth="1.6" />
     </IconSvg>
   );
 }
@@ -132,15 +131,10 @@ function ExteriorIcon() {
   return (
     <IconSvg>
       <path
-        d="M3.5 10.5 12 3.5l8.5 7V20a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1v-9.5Z"
+        d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2M9.6 4.6A2 2 0 1 1 11 8H2M12.6 19.4A2 2 0 1 0 14 16H2"
         stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M9.5 21v-6a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v6"
-        stroke="currentColor"
-        strokeWidth="1.6"
+        strokeWidth="1.7"
+        strokeLinecap="round"
         strokeLinejoin="round"
       />
     </IconSvg>
@@ -151,17 +145,11 @@ function CommercialIcon() {
   return (
     <IconSvg>
       <path
-        d="M4 21V5a1.5 1.5 0 0 1 1.5-1.5h7A1.5 1.5 0 0 1 14 5v16M14 9.5h4.5A1.5 1.5 0 0 1 20 11v10M2.5 21h19"
+        d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"
         stroke="currentColor"
-        strokeWidth="1.6"
+        strokeWidth="1.7"
         strokeLinecap="round"
         strokeLinejoin="round"
-      />
-      <path
-        d="M7.5 7.5h3M7.5 11.5h3M7.5 15.5h3M16.5 13.5h1M16.5 17h1"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
       />
     </IconSvg>
   );
@@ -170,12 +158,12 @@ function CommercialIcon() {
 function CabinetIcon() {
   return (
     <IconSvg>
-      <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" strokeWidth="1.6" />
       <path
-        d="M12 4v16M9 10.5v3M15 10.5v3"
+        d="M12 2.69 17.66 8.35a8 8 0 1 1-11.31 0Z"
         stroke="currentColor"
-        strokeWidth="1.6"
+        strokeWidth="1.7"
         strokeLinecap="round"
+        strokeLinejoin="round"
       />
     </IconSvg>
   );
@@ -184,19 +172,14 @@ function CabinetIcon() {
 function ColorIcon() {
   return (
     <IconSvg>
+      <rect x="6" y="6" width="12" height="12" rx="2" stroke="currentColor" strokeWidth="1.7" />
+      <rect x="9" y="9" width="6" height="6" stroke="currentColor" strokeWidth="1.7" />
       <path
-        d="M7 4h6a1.5 1.5 0 0 1 1.5 1.5v13A2.5 2.5 0 0 1 12 21H7a1.5 1.5 0 0 1-1.5-1.5v-14A1.5 1.5 0 0 1 7 4Z"
+        d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"
         stroke="currentColor"
-        strokeWidth="1.6"
-      />
-      <path
-        d="M14.5 7.5 18.8 10a1.5 1.5 0 0 1 .5 2l-4.8 8.2M5.5 10h9M5.5 15h9"
-        stroke="currentColor"
-        strokeWidth="1.6"
+        strokeWidth="1.7"
         strokeLinecap="round"
-        strokeLinejoin="round"
       />
-      <circle cx="9.5" cy="18" r="1" fill="currentColor" />
     </IconSvg>
   );
 }
@@ -204,18 +187,14 @@ function ColorIcon() {
 function TextureIcon() {
   return (
     <IconSvg>
+      <rect x="5" y="11" width="14" height="10" rx="2" stroke="currentColor" strokeWidth="1.7" />
       <path
-        d="m12 3 1.7 4.8L18.5 9.5l-4.8 1.7L12 16l-1.7-4.8L5.5 9.5l4.8-1.7L12 3Z"
+        d="M8 11V7a4 4 0 0 1 8 0v4"
         stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M4.5 19.5c2.5-1.5 5-1.5 7.5 0s5 1.5 7.5 0"
-        stroke="currentColor"
-        strokeWidth="1.6"
+        strokeWidth="1.7"
         strokeLinecap="round"
       />
+      <circle cx="12" cy="16" r="1.2" fill="currentColor" />
     </IconSvg>
   );
 }

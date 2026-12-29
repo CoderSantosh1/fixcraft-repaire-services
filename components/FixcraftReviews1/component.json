@@ -12,5 +12,117 @@
     "rating",
     "items"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "eyebrow": "Client Reviews",
+    "headingPrefix": "Five-Star Service,",
+    "headingHighlight": "Happy",
+    "headingSuffix": "Homes",
+    "description": "Homeowners and business owners share how fast diagnostics, honest pricing, and spotless cleanup kept their spaces running smoothly.",
+    "rating": {
+      "label": "Average client rating",
+      "outOf": 5,
+      "score": 4.9,
+      "basedOn": "Based on 2,400+ verified repairs",
+      "starsLabel": "out of 5 stars"
+    },
+    "breakdown": [
+      {
+        "stars": 5,
+        "percent": 93
+      },
+      {
+        "stars": 4,
+        "percent": 5
+      },
+      {
+        "stars": 3,
+        "percent": 1
+      },
+      {
+        "stars": 2,
+        "percent": 1
+      },
+      {
+        "stars": 1,
+        "percent": 0
+      }
+    ],
+    "nextLabel": "Next review",
+    "prevLabel": "Previous review",
+    "autoplayMs": 6500,
+    "ctaHeading": "Need a repair handled quickly and properly?",
+    "highlights": [
+      {
+        "label": "Repeat & referral clients",
+        "value": "95%"
+      },
+      {
+        "label": "Arrived on schedule",
+        "value": "99%"
+      }
+    ],
+    "selectLabel": "Show review from",
+    "sliderLabel": "Client reviews",
+    "primaryButton": "Get a Free Quote",
+    "ctaDescription": "Schedule a same-day visit and approve your flat estimate before work begins.",
+    "secondaryButton": "View Our Gallery",
+    "primaryButtonHref": "/contact",
+    "secondaryButtonHref": "/gallery",
+    "items": [
+      {
+        "id": "fixcraft-review-1",
+        "date": "November 2026",
+        "name": "Rohan Deshmukh",
+        "role": "Homeowner, Oakridge",
+        "quote": "Our front-load washer stopped spinning right before the weekend. The FixCraft tech arrived in two hours, replaced the worn belt, and left the laundry room spotless.",
+        "rating": 5,
+        "service": "Appliance Repair"
+      },
+      {
+        "id": "fixcraft-review-2",
+        "date": "October 2026",
+        "name": "Emily Carter",
+        "role": "Homeowner, Harbor View",
+        "quote": "Our AC died during a heatwave. FixCraft diagnosed a bad capacitor, refilled the coolant, and had the whole house cool again before dinner with zero surprise fees.",
+        "rating": 5,
+        "service": "AC & HVAC Repair"
+      },
+      {
+        "id": "fixcraft-review-3",
+        "date": "September 2026",
+        "name": "Vikram Mehta",
+        "role": "Cafe Manager, Downtown",
+        "quote": "They traced a tripping breaker that two other contractors missed. Neat wiring, labeled panel, and they worked outside peak service hours so we stayed open.",
+        "rating": 5,
+        "service": "Electrical & Wiring"
+      },
+      {
+        "id": "fixcraft-review-4",
+        "date": "August 2026",
+        "name": "Hannah Kim",
+        "role": "Homeowner, Maple Lane",
+        "quote": "Fixed a stubborn under-sink leak and replaced our kitchen faucet in under an hour. Everything was pressure-tested and explained clearly.",
+        "rating": 5,
+        "service": "Plumbing & Leak Fix"
+      },
+      {
+        "id": "fixcraft-review-5",
+        "date": "July 2026",
+        "name": "Omar Farooq",
+        "role": "Freelance Designer, Crestview",
+        "quote": "Thought my laptop motherboard was dead for good. Their micro-lab replaced a shorted chip the same afternoon and saved every single project file.",
+        "rating": 5,
+        "service": "Electronics & Devices"
+      },
+      {
+        "id": "fixcraft-review-6",
+        "date": "June 2026",
+        "name": "Claire Bennett",
+        "role": "Studio Owner, Market Square",
+        "quote": "Installed two smart deadbolts and aligned our stubborn entry door cleanly. Friendly crew, punctual, and exact to the estimate quoted.",
+        "rating": 4,
+        "service": "Hardware & Smart Locks"
+      }
+    ]
+  }
 }

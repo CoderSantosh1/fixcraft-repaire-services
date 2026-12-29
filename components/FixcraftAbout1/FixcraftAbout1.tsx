@@ -198,7 +198,7 @@ function CountUp({
 
   return (
     <span ref={ref} className="tabular-nums">
-      {value}
+      {String(value ?? "")}
     </span>
   );
 }

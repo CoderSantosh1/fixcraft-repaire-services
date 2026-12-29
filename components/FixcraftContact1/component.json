@@ -13,5 +13,83 @@
     "badge",
     "form"
   ],
-  "defaultContent": {}
+  "defaultContent": {
+    "eyebrow": "Contact Us",
+    "headingPrefix": "Let's Get It",
+    "headingHighlight": "Fixed",
+    "headingSuffix": "Today",
+    "description": "Tell us what needs repair and your preferred arrival window. Every request gets a fast, personal confirmation from a FixCraft coordinator.",
+    "badge": "Same-day response within 2 hours",
+    "info": [
+      {
+        "href": "tel:+18005550199",
+        "icon": "phone",
+        "label": "Call dispatch",
+        "value": "+1 (800) 555-0199"
+      },
+      {
+        "href": "mailto:support@fixcraft.example",
+        "icon": "mail",
+        "label": "Email us",
+        "value": "support@fixcraft.example"
+      },
+      {
+        "icon": "pin",
+        "label": "Service hub",
+        "value": "410 Foundry Avenue, Unit 12"
+      },
+      {
+        "icon": "clock",
+        "label": "Working hours",
+        "value": "Mon – Sun, 7:00 AM – 9:00 PM"
+      }
+    ],
+    "form": {
+      "title": "Request a Repair Estimate",
+      "subtitle": "Share a few quick details and we will reply with availability and upfront pricing.",
+      "submit": "Book Repair",
+      "sending": "Sending…",
+      "privacyNote": "We only use your details to schedule this service request.",
+      "errors": {
+        "email": "Enter a valid email address.",
+        "submit": "Something went wrong while sending. Please try again.",
+        "required": "This field is required."
+      },
+      "fields": {
+        "name": {
+          "label": "Full name",
+          "placeholder": "Your name"
+        },
+        "email": {
+          "label": "Email address",
+          "placeholder": "you@example.com"
+        },
+        "phone": {
+          "label": "Phone number",
+          "placeholder": "Best callback number"
+        },
+        "service": {
+          "label": "Repair category",
+          "placeholder": "Select a service",
+          "options": [
+            "Appliance Repair",
+            "AC & HVAC Repair",
+            "Electrical & Wiring",
+            "Plumbing & Leak Fix",
+            "Electronics & Devices",
+            "Hardware & Smart Locks"
+          ]
+        },
+        "message": {
+          "label": "Describe the issue",
+          "placeholder": "Brand/model, symptoms noticed, preferred time…"
+        }
+      },
+      "success": {
+        "title": "Thank you, booking received",
+        "button": "Send another request",
+        "description": "A FixCraft coordinator will contact you shortly to confirm your technician slot and diagnostic estimate."
+      }
+    }
+  }
 }
