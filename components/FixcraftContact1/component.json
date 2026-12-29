@@ -1,0 +1,17 @@
+{
+  "key": "FixcraftContact1",
+  "sectionType": "Contact",
+  "folder": "contact",
+  "name": "FixcraftContact1",
+  "editorFields": [
+    "eyebrow",
+    "headingPrefix",
+    "headingHighlight",
+    "headingSuffix",
+    "description",
+    "info",
+    "badge",
+    "form"
+  ],
+  "defaultContent": {}
+}

@@ -1,0 +1,20 @@
+Lestow Theme Upload package (FixCraft Repairing Theme)
+Source template key: paintly-home-20261210000000
+Theme key: fixcraft-repair-20261229000000
+Category slug: home-services
+Prefix rename: Paintly -> Fixcraft
+Fonts: Space Grotesk (headings), Plus Jakarta Sans (body), Oswald (condensed display)
+Colors: Deep Forest Teal (#0F766E / #0B4F4A) + Safety Orange (#F97316) + Charcoal Slate (#0F172A)
+
+Assets stored locally under assets/:
+- logo.svg
+- hero.png
+- about.png
+- service-1.png (Appliance Repair)
+- service-2.png (AC & HVAC Repair)
+- service-3.png (Electrical Repair)
+- service-4.png (Plumbing Repair)
+- service-5.png (Electronics & Device Repair)
+- service-6.png (Carpentry & Smart Home Fixtures)
+
+Note: Local preview files (package.json, node_modules, vite config, etc.) are excluded via .gitignore.

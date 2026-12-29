@@ -1,0 +1,19 @@
+{
+  "key": "FixcraftHero1",
+  "sectionType": "Hero",
+  "folder": "hero",
+  "name": "FixcraftHero1",
+  "editorFields": [
+    "backgroundImage",
+    "backgroundAlt",
+    "headingLine1",
+    "headingLine2Prefix",
+    "headingHighlight",
+    "descriptionLine1",
+    "descriptionLine2",
+    "primaryButton",
+    "primaryButtonHref",
+    "features"
+  ],
+  "defaultContent": {}
+}

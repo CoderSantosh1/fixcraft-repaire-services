@@ -1,0 +1,21 @@
+{
+  "key": "FixcraftServices1",
+  "sectionType": "Services",
+  "folder": "services",
+  "name": "FixcraftServices1",
+  "editorFields": [
+    "eyebrow",
+    "headingPrefix",
+    "headingHighlight",
+    "headingSuffix",
+    "description",
+    "items",
+    "ctaHeading",
+    "ctaDescription",
+    "ctaButton",
+    "ctaButtonHref",
+    "ctaSecondaryButton",
+    "ctaSecondaryButtonHref"
+  ],
+  "defaultContent": {}
+}

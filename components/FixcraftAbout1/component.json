@@ -1,0 +1,27 @@
+{
+  "key": "FixcraftAbout1",
+  "sectionType": "About",
+  "folder": "about",
+  "name": "FixcraftAbout1",
+  "editorFields": [
+    "eyebrow",
+    "headingPrefix",
+    "headingHighlight",
+    "headingSuffix",
+    "description",
+    "secondaryDescription",
+    "image",
+    "imageAlt",
+    "experienceNumber",
+    "experienceLabel",
+    "badgeTitle",
+    "badgeSubtitle",
+    "highlights",
+    "stats",
+    "primaryButton",
+    "primaryButtonHref",
+    "secondaryButton",
+    "secondaryButtonHref"
+  ],
+  "defaultContent": {}
+}

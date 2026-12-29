@@ -1,0 +1,16 @@
+{
+  "key": "FixcraftReviews1",
+  "sectionType": "Reviews",
+  "folder": "reviews",
+  "name": "FixcraftReviews1",
+  "editorFields": [
+    "eyebrow",
+    "headingPrefix",
+    "headingHighlight",
+    "headingSuffix",
+    "description",
+    "rating",
+    "items"
+  ],
+  "defaultContent": {}
+}

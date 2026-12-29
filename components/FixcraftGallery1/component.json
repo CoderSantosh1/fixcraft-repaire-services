@@ -1,0 +1,21 @@
+{
+  "key": "FixcraftGallery1",
+  "sectionType": "Gallery",
+  "folder": "gallery",
+  "name": "FixcraftGallery1",
+  "editorFields": [
+    "eyebrow",
+    "headingPrefix",
+    "headingHighlight",
+    "headingSuffix",
+    "description",
+    "viewProjectLabel",
+    "closeModalLabel",
+    "prevModalLabel",
+    "nextModalLabel",
+    "secondaryButton",
+    "secondaryButtonHref",
+    "items"
+  ],
+  "defaultContent": {}
+}

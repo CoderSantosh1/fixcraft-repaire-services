@@ -1,0 +1,20 @@
+{
+  "key": "FixcraftFooter1",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "FixcraftFooter1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "logoHref",
+    "tagline",
+    "description",
+    "cta",
+    "columns",
+    "contactTitle",
+    "contact",
+    "socialTitle",
+    "social"
+  ],
+  "defaultContent": {}
+}

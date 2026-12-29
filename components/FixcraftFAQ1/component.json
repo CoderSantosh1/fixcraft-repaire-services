@@ -1,0 +1,19 @@
+{
+  "key": "FixcraftFAQ1",
+  "sectionType": "FAQ",
+  "folder": "faq",
+  "name": "FixcraftFAQ1",
+  "editorFields": [
+    "eyebrow",
+    "headingPrefix",
+    "headingHighlight",
+    "headingSuffix",
+    "description",
+    "items",
+    "supportTitle",
+    "supportDescription",
+    "supportButton",
+    "supportButtonHref"
+  ],
+  "defaultContent": {}
+}

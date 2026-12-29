@@ -1,0 +1,27 @@
+# Dependencies & package manifests (do not push to GitHub)
+node_modules/
+package.json
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Local preview runner files
+dist/
+.vite/
+index.html
+vite.config.ts
+tsconfig.json
+tsconfig.app.json
+tsconfig.node.json
+postcss.config.js
+postcss.config.cjs
+tailwind.config.js
+tailwind.config.ts
+src/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log

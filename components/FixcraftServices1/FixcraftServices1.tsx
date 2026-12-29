@@ -1,0 +1,632 @@
+'use client';
+function ensureFixcraftTheme() {
+  if (typeof document === "undefined") return;
+  if (!document.getElementById("fixcraft-fonts")) {
+    const link = document.createElement("link");
+    link.id = "fixcraft-fonts";
+    link.rel = "stylesheet";
+    link.href = "https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap";
+    document.head.appendChild(link);
+  }
+  let style = document.getElementById("fixcraft-theme");
+  if (!style) {
+    style = document.createElement("style");
+    style.id = "fixcraft-theme";
+    document.head.appendChild(style);
+  }
+  style.textContent = ".font-fixcraft{font-family:var(--font-body,\"Plus Jakarta Sans\",Arial,Helvetica,sans-serif)}.font-fixcraft-display{font-family:var(--font-heading,\"Space Grotesk\",\"Plus Jakarta Sans\",sans-serif)}.font-fixcraft-oswald{font-family:\"Oswald\",Impact,sans-serif}@keyframes navbar-enter{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:translateY(0)}}.animate-navbar-enter{animation:navbar-enter .55s cubic-bezier(.22,1,.36,1) both}@media (prefers-reduced-motion:reduce){.animate-navbar-enter{animation:none}}[data-site-theme-root] [class~='bg-[#F97316]'],[data-site-theme-root] [class~='bg-[#FB923C]']{background-color:var(--secondary-bg,#F97316)!important}[data-site-theme-root] [class~='hover:bg-[#FB923C]']:hover{background-color:color-mix(in srgb,var(--secondary-bg,#F97316) 85%,white)!important;color:#0F172A!important}[data-site-theme-root] [class~='hover:text-white']:hover{color:#ffffff!important}[data-site-theme-root] [class~='text-[#0F172A]']{color:var(--secondary-text,#0F172A)!important}[data-site-theme-root] [class~='text-[#0F766E]'],[data-site-theme-root] [class~='text-[#0B4F4A]']{color:var(--primary-bg,#0F766E)!important}[data-site-theme-root] [class~='bg-[#0F766E]'],[data-site-theme-root] [class~='bg-[#0B4F4A]']{background-color:var(--primary-bg,#0F766E)!important}[data-site-theme-root] [class~='bg-[#E6F7F5]'],[data-site-theme-root] [class~='bg-[#CCFBF1]'],[data-site-theme-root] [class~='bg-[#99F6E4]']{background-color:color-mix(in srgb,var(--primary-bg,#0F766E) 12%,white)!important}[data-site-theme-root] [class~='text-[#F97316]'],[data-site-theme-root] [class~='text-[#FB923C]']{color:var(--secondary-bg,#F97316)!important}[data-site-theme-root] [class~='bg-[linear-gradient(180deg,#0B4F4A,#0F766E_70%,#14B8A6)]']{background-image:linear-gradient(180deg,var(--hero-bg,#0B4F4A),var(--primary-bg,#0F766E),var(--color-primary-light,#14B8A6))!important}[data-site-theme-root] [class~='bg-[linear-gradient(90deg,#0B4F4A,#0F766E_55%,#14B8A6)]']{background-image:linear-gradient(90deg,var(--header-bg,#0B4F4A),var(--primary-bg,#0F766E),var(--color-primary-light,#14B8A6))!important}[data-site-theme-root] [fill='#F97316']{fill:var(--secondary-bg,#F97316)!important}[data-site-theme-root] [class~='bg-[linear-gradient(160deg,#0B4F4A,#0F766E)]']{background-image:linear-gradient(160deg,var(--header-bg,#0B4F4A),var(--primary-bg,#0F766E))!important}";
+}
+import { mapThemeUploadAssetsInData, toLestowHref } from "../../../lib/fixcraftAssets";
+function normalizePackMedia(value) {
+  if (typeof value === "string") {
+    const t = value.trim();
+    if (/^assets\//i.test(t) && /\.(webp|png|jpe?g|gif|svg|avif|mp4|webm)(\?|$)/i.test(t)) return t.replace(/^assets\//i, "");
+    return value;
+  }
+  if (Array.isArray(value)) return value.map(normalizePackMedia);
+  if (value && typeof value === "object") {
+    const out = {};
+    for (const [k, v] of Object.entries(value)) out[k] = normalizePackMedia(v);
+    return out;
+  }
+  return value;
+}
+function mergePackContent(incoming, defaults) {
+  const base = { ...defaults };
+  const src = incoming && typeof incoming === "object" ? incoming : {};
+  for (const [k, v] of Object.entries(src)) {
+    if (v == null || v === "") continue;
+    if (Array.isArray(v) && v.length === 0) continue;
+    base[k] = v;
+  }
+  return mapThemeUploadAssetsInData(normalizePackMedia(base));
+}
+function normalize(raw) {
+  return raw && typeof raw === "object" ? { ...raw } : {};
+}
+const inter = { className: "font-fixcraft" };
+const poppins = { className: "font-fixcraft-display" };
+const figtree = { className: "font-fixcraft" };
+const bebas = { className: "font-fixcraft-oswald" };
+
+const PACK_DEFAULTS = {"eyebrow":"Our Services","headingPrefix":"Expert Repair","headingHighlight":"Solutions","headingSuffix":"for Every System","description":"Whether fixing a leaking pipe or restoring a malfunctioning AC unit, our licensed technicians bring the right tools, genuine parts, and clean workmanship.","ctaHeading":"Not sure which repair service you need?","ctaDescription":"Book a quick diagnostic visit and receive a clear, itemized quote before any work begins.","ctaButton":"Get a Free Quote","ctaButtonHref":"/#contact","ctaSecondaryButton":"Book a Repair","ctaSecondaryButtonHref":"/#contact","items":[{"tag":"Most Popular","href":"/#contact","icon":"interior","image":"assets/service-1.jpg","imageAlt":"Precision wrenches and repair tools organized in an orange toolbox","detail":"Same-day visit · Genuine OEM parts","title":"Appliance Repair","points":["Washers, dryers, fridges & ovens","OEM replacement parts with warranty"],"featured":true,"linkText":"Book Appliance Repair","description":"Fast diagnostics and durable repairs for refrigerators, washing machines, dishwashers, ovens, and microwaves across all major brands."},{"tag":"Climate Care","href":"/#contact","icon":"exterior","image":"assets/service-2.jpg","imageAlt":"HVAC technician servicing outdoor air conditioner unit with gauge manifold","detail":"2–4 hrs service · Gas & filter check","title":"AC & HVAC Repair","points":["Cooling checks & refrigerant recharge","Coil cleaning & thermostat tuning"],"linkText":"Book AC Repair","description":"Restore peak cooling and airflow with expert compressor repair, leak detection, coil servicing, and smart thermostat calibration."},{"tag":"Safety First","href":"/#contact","icon":"commercial","image":"assets/service-3.jpg","imageAlt":"Licensed electrician testing breaker panel circuits with digital multimeter","detail":"Licensed techs · Code-compliant work","title":"Electrical & Wiring","points":["Breaker panels, outlets & lighting","Short-circuit tracing & load balancing"],"linkText":"Request Electrician","description":"Safe, code-compliant troubleshooting for tripping breakers, faulty switches, ceiling fans, surge protection, and home rewiring."},{"tag":"Rapid Response","href":"/#contact","icon":"cabinet","image":"assets/service-4.jpg","imageAlt":"Chrome kitchen faucet close-up during leak inspection","detail":"Emergency slots · Leak-free test","title":"Plumbing & Leak Fix","points":["Faucets, valves, drains & water heaters","Pressure-tested pipe sealing"],"linkText":"Book Plumber","description":"Stop drips, clogs, and hidden leaks fast with dependable faucet replacement, pipe repair, drain clearing, and heater servicing."},{"tag":"Micro-Lab","href":"/#contact","icon":"color","image":"assets/service-5.jpg","imageAlt":"Technician repairing a disassembled smartphone motherboard at workbench","detail":"Same-day fix · Data-safe repair","title":"Electronics & Devices","points":["Screens, batteries & charging ports","Board-level micro-soldering diagnostics"],"linkText":"Repair My Device","description":"Precision screen, battery, and motherboard repairs for smartphones, tablets, laptops, and home entertainment electronics."},{"tag":"Smart Upgrades","href":"/#contact","icon":"texture","image":"assets/service-6.jpg","imageAlt":"Technician tightening door lock hardware using cordless drill","detail":"1–2 hrs install · Clean finish","title":"Hardware & Smart Locks","points":["Door locks, hinges & cabinet alignment","Smart lock & doorbell setup"],"linkText":"Book Handyman","description":"Sturdy door hardware adjustments, hinge repairs, shelf mounting, and seamless smart lock or video doorbell installations."}]};
+
+import type { CSSProperties, KeyboardEvent, ReactNode } from "react";
+import { useEffect, useId, useRef, useState } from "react";
+
+
+
+const EASE = "ease-[cubic-bezier(0.22,1,0.36,1)]";
+const REVEAL = `transition-[opacity,translate] duration-700 ${EASE} motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none`;
+const HOVER = "[@media(hover:hover)]";
+const QUOTE_LABEL = "Book Repair";
+
+/*
+ * Panel switching.
+ * Every service panel sits in the same grid cell. The selected one "rolls on" over the
+ * previous one with a left-to-right clip-path wipe. A panel that is switched off keeps its
+ * open clip and visibility for 800ms (longer than the 700ms wipe) so the incoming panel
+ * always covers it, then it closes instantly and drops out of the tab order.
+ */
+const WIPE_ON =
+  "[clip-path:inset(0_0_0_0)] [transition:clip-path_700ms_cubic-bezier(0.65,0,0.35,1)] motion-reduce:[transition:none]";
+const WIPE_OFF =
+  "[clip-path:inset(0_100%_0_0)] [transition:clip-path_0s_linear_800ms] motion-reduce:[transition:none]";
+const PANEL_ON =
+  "visible grid-rows-[1fr] lg:z-10 [transition:grid-template-rows_500ms_cubic-bezier(0.22,1,0.36,1),visibility_0s] motion-reduce:[transition:none]";
+const PANEL_OFF =
+  "invisible grid-rows-[0fr] lg:z-0 [transition:grid-template-rows_500ms_cubic-bezier(0.22,1,0.36,1),visibility_0s_linear_800ms] motion-reduce:[transition:none]";
+
+interface Swatch {
+  /** The paint colour. Used for the panel, the row chip and the glow. */
+  base: string;
+}
+
+const SWATCHES: Swatch[] = [
+  { base: "#0F766E" },
+  { base: "#EA580C" },
+  { base: "#1E3A5F" },
+  { base: "#15803D" },
+  { base: "#B45309" },
+  { base: "#0369A1" },
+];
+
+/**
+ * Painting facts for each service type, shown as small chips on the colour panel.
+ * Separate facts with "·". To override one, add a `detail: "..."` string to a service
+ * in content.json.
+ */
+const SERVICE_DETAIL: Record<string, string> = {
+  interior: "Same-day visit · Genuine OEM parts",
+  exterior: "2–4 hrs service · Gas & filter check",
+  commercial: "Licensed techs · Code-compliant work",
+  cabinet: "Emergency slots · Leak-free test",
+  color: "Same-day fix · Data-safe repair",
+  texture: "1–2 hrs install · Clean finish",
+};
+
+function IconSvg({ children }: { children: ReactNode }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-6 w-6">
+      {children}
+    </svg>
+  );
+}
+
+function InteriorIcon() {
+  return (
+    <IconSvg>
+      <rect x="4" y="4" width="13" height="5" rx="1.5" stroke="currentColor" strokeWidth="1.6" />
+      <path
+        d="M17 6.5h2.2a1.3 1.3 0 0 1 1.3 1.3v2.4a1.3 1.3 0 0 1-1.3 1.3H11.8a1.3 1.3 0 0 0-1.3 1.3V15"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+      />
+      <rect x="8.5" y="15" width="4" height="5.5" rx="1.2" stroke="currentColor" strokeWidth="1.6" />
+    </IconSvg>
+  );
+}
+
+function ExteriorIcon() {
+  return (
+    <IconSvg>
+      <path
+        d="M3.5 10.5 12 3.5l8.5 7V20a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1v-9.5Z"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M9.5 21v-6a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v6"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinejoin="round"
+      />
+    </IconSvg>
+  );
+}
+
+function CommercialIcon() {
+  return (
+    <IconSvg>
+      <path
+        d="M4 21V5a1.5 1.5 0 0 1 1.5-1.5h7A1.5 1.5 0 0 1 14 5v16M14 9.5h4.5A1.5 1.5 0 0 1 20 11v10M2.5 21h19"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M7.5 7.5h3M7.5 11.5h3M7.5 15.5h3M16.5 13.5h1M16.5 17h1"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+      />
+    </IconSvg>
+  );
+}
+
+function CabinetIcon() {
+  return (
+    <IconSvg>
+      <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" strokeWidth="1.6" />
+      <path
+        d="M12 4v16M9 10.5v3M15 10.5v3"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+      />
+    </IconSvg>
+  );
+}
+
+function ColorIcon() {
+  return (
+    <IconSvg>
+      <path
+        d="M7 4h6a1.5 1.5 0 0 1 1.5 1.5v13A2.5 2.5 0 0 1 12 21H7a1.5 1.5 0 0 1-1.5-1.5v-14A1.5 1.5 0 0 1 7 4Z"
+        stroke="currentColor"
+        strokeWidth="1.6"
+      />
+      <path
+        d="M14.5 7.5 18.8 10a1.5 1.5 0 0 1 .5 2l-4.8 8.2M5.5 10h9M5.5 15h9"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx="9.5" cy="18" r="1" fill="currentColor" />
+    </IconSvg>
+  );
+}
+
+function TextureIcon() {
+  return (
+    <IconSvg>
+      <path
+        d="m12 3 1.7 4.8L18.5 9.5l-4.8 1.7L12 16l-1.7-4.8L5.5 9.5l4.8-1.7L12 3Z"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M4.5 19.5c2.5-1.5 5-1.5 7.5 0s5 1.5 7.5 0"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+      />
+    </IconSvg>
+  );
+}
+
+const SERVICE_ICONS: Record<string, () => ReactNode> = {
+  interior: InteriorIcon,
+  exterior: ExteriorIcon,
+  commercial: CommercialIcon,
+  cabinet: CabinetIcon,
+  color: ColorIcon,
+  texture: TextureIcon,
+};
+
+function Chevron({ direction = "right" }: { direction?: "left" | "right" }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="h-4 w-4"
+    >
+      <path d={direction === "left" ? "m15 18-6-6 6-6" : "m9 18 6-6-6-6"} />
+    </svg>
+  );
+}
+
+/**
+ * A wall being rolled in the service colour. The last stripe and the roller
+ * travel up together when the panel opens.
+ */
+function PaintedWall({ color, id, open }: { color: string; id: string; open: boolean }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 560 260"
+      preserveAspectRatio="xMidYMid slice"
+      className="absolute inset-0 h-full w-full"
+    >
+      <defs>
+        {/* Roughens the edges so they read as wet paint. */}
+        <filter id={id} x="-10%" y="-10%" width="120%" height="120%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.09 0.035" numOctaves="3" seed="7" />
+          <feDisplacementMap in="SourceGraphic" scale="16" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+      </defs>
+
+      <g fill={color} filter={`url(#${id})`}>
+        <path d="M-30-30H196V290H-30Z" />
+        <rect x="186" y="-30" width="94" height="320" />
+        <rect x="270" y="34" width="86" height="260" rx="8" />
+      </g>
+
+      {/* Soft seams between roller passes */}
+      <path d="M96-10V270M188-10V270M274 40V270" stroke="#fff" strokeOpacity="0.14" strokeWidth="5" />
+
+      <g
+        className={`motion-reduce:[transform:none] motion-reduce:[transition:none] ${
+          open
+            ? "[transform:translateY(0px)] [transition:transform_1100ms_cubic-bezier(0.22,1,0.36,1)_350ms]"
+            : "[transform:translateY(120px)] [transition:transform_0s_linear_800ms]"
+        }`}
+      >
+        <rect x="346" y="92" width="86" height="300" fill={color} filter={`url(#${id})`} />
+
+        {/* Paint roller */}
+        <g strokeLinecap="round" strokeLinejoin="round" fill="none">
+          <path d="M438 86H456V120L389 138V164" stroke="#0F172A" strokeWidth="6" />
+          <path d="M389 164V230" stroke="#0F172A" strokeWidth="16" />
+          <rect x="336" y="68" width="104" height="36" rx="14" fill={color} />
+          <rect x="336" y="68" width="104" height="36" rx="14" fill="#000" fillOpacity="0.14" />
+          <path d="M350 77H426" stroke="#fff" strokeOpacity="0.5" strokeWidth="5" />
+        </g>
+      </g>
+    </svg>
+  );
+}
+
+function CheckIcon() {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 16 16"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="h-3.5 w-3.5 shrink-0"
+    >
+      <path d="m3 8.5 3.2 3L13 4.5" />
+    </svg>
+  );
+}
+
+/** Flips to `true` once the element scrolls into view, and stays there. */
+function useReveal<T extends Element>(threshold: number) {
+  const ref = useRef<T>(null);
+  const [revealed, setRevealed] = useState(false);
+
+  useEffect(() => {
+    const node = ref.current;
+    if (!node) return;
+
+    if (typeof IntersectionObserver === "undefined") {
+      const timer = setTimeout(() => setRevealed(true), 0);
+      return () => clearTimeout(timer);
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setRevealed(true);
+          observer.disconnect();
+        }
+      },
+      { threshold }
+    );
+
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [threshold]);
+
+  return [ref, revealed] as const;
+}
+
+export default function FixcraftServices1({ data }: { data?: any }) {
+  ensureFixcraftTheme();
+  data = normalize(mergePackContent(data, PACK_DEFAULTS));
+  const count = data.items.length;
+  const featuredIndex = data.items.findIndex((item) => item.featured);
+  const startIndex =
+    featuredIndex >= 0 ? featuredIndex : Math.min(2, Math.max(count - 1, 0));
+
+  const [sectionRef, revealed] = useReveal<HTMLElement>(0.12);
+  const [active, setActive] = useState<number | null>(startIndex);
+  const [interacted, setInteracted] = useState(false);
+  const rowRefs = useRef<(HTMLButtonElement | null)[]>([]);
+  const baseId = useId();
+  const headingId = `${baseId}-heading`;
+
+  if (count === 0) return null;
+
+  const select = (index: number) => {
+    if (index === active) {
+      if (typeof window !== "undefined" && window.matchMedia("(min-width: 1024px)").matches) {
+        return;
+      }
+      setInteracted(true);
+      setActive(null);
+      return;
+    }
+    setInteracted(true);
+    setActive(index);
+  };
+
+  const onRowKeyDown = (event: KeyboardEvent<HTMLButtonElement>, index: number) => {
+    const targets: Record<string, number> = {
+      ArrowDown: index + 1,
+      ArrowUp: index - 1,
+      Home: 0,
+      End: count - 1,
+    };
+    if (!(event.key in targets)) return;
+    event.preventDefault();
+    rowRefs.current[(targets[event.key] + count) % count]?.focus();
+  };
+
+  const reveal = (on: boolean, delay: number) => ({
+    className: `${REVEAL} ${on ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"}`,
+    style: { transitionDelay: on ? `${delay}ms` : "0ms" },
+  });
+
+  const header = reveal(revealed, 60);
+  const list = reveal(revealed, 260);
+
+  return (
+    <section
+      id="services"
+      ref={sectionRef}
+      aria-labelledby={headingId}
+      className={`${figtree.className} relative w-full overflow-hidden bg-white antialiased`}
+    >
+      <div className="relative mx-auto max-w-[1280px] px-5 py-8 sm:px-8 lg:px-[clamp(40px,4.78vw,61px)]">
+        {/* Header: heading on the left, intro on the right */}
+        <div
+          style={header.style}
+          className={`grid gap-6 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-end lg:gap-16 ${header.className}`}
+        >
+          <div>
+            <span className="inline-flex items-center gap-2.5 text-[14px] font-medium text-[#0F766E]">
+              <span aria-hidden="true" className="h-2 w-2 rounded-full bg-[#F97316]" />
+              {data.eyebrow}
+            </span>
+
+            <h2
+              id={headingId}
+              className="mt-4 max-w-[760px] text-balance text-[clamp(34px,4.4vw,56px)] leading-[1.05] font-medium tracking-[-0.03em] text-[#0F172A]"
+            >
+              {data.headingPrefix}{" "}
+              <span className="relative inline-block text-[#0F766E]">
+                {data.headingHighlight}
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 250 20"
+                  preserveAspectRatio="none"
+                  fill="none"
+                  className={`pointer-events-none absolute top-[88%] left-[2%] h-[0.15em] w-[96%] transition-[clip-path] duration-700 ${EASE} motion-reduce:[clip-path:inset(0_0_0_0)] motion-reduce:transition-none ${
+                    revealed
+                      ? "[clip-path:inset(0_0_0_0)]"
+                      : "[clip-path:inset(0_100%_0_0)]"
+                  }`}
+                  style={{ transitionDelay: revealed ? "500ms" : "0ms" }}
+                >
+                  <path
+                    d="M2 17C60 8 150 2 242 3c8 0 9 8 1 8C160 9 80 13 4 20c-4 0-5-2-2-3Z"
+                    fill="#F97316"
+                  />
+                </svg>
+              </span>{" "}
+              {data.headingSuffix}
+            </h2>
+          </div>
+
+          <p className="max-w-[460px] text-[16px] leading-[1.65] text-[#475569] sm:text-[17px] lg:justify-self-end lg:pb-2">
+            {data.description}
+          </p>
+        </div>
+
+        {/*
+          Services: a list on the left, one large colour panel on the right.
+          Below `lg` it becomes an accordion and each panel opens under its own row.
+        */}
+        <div
+          style={{ ...list.style, "--rows": `repeat(${count}, auto) 1fr` } as CSSProperties}
+          className={`mt-12 grid gap-2.5 lg:mt-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-x-10 lg:gap-y-2 lg:[grid-template-rows:var(--rows)] ${list.className}`}
+        >
+          {data.items.map((service, index) => {
+            const swatch = SWATCHES[index % SWATCHES.length];
+            const Icon = SERVICE_ICONS[service.icon] ?? InteriorIcon;
+            const media = service as typeof service & {
+              image?: string;
+              imageAlt?: string;
+              detail?: string;
+            };
+            const detail = media.detail ?? SERVICE_DETAIL[service.icon];
+            const facts = detail
+              ? detail.split("·").map((fact) => fact.trim()).filter(Boolean)
+              : [];
+            const isActive = active === index;
+            const isDesktopFallback = active === null && index === startIndex;
+            const open = (isActive || isDesktopFallback) && revealed;
+            const rowId = `${baseId}-row-${index}`;
+            const panelId = `${baseId}-panel-${index}`;
+
+            return (
+              <div
+                key={`${service.title}-${index}`}
+                className={`rounded-[22px] transition-[background-color,box-shadow] duration-500 motion-reduce:transition-none lg:contents ${
+                  isActive
+                    ? "bg-white shadow-[0_18px_40px_-26px_rgba(15,23,42,0.45)]"
+                    : "bg-white/55"
+                }`}
+              >
+                <button
+                  ref={(node) => {
+                    rowRefs.current[index] = node;
+                  }}
+                  id={rowId}
+                  type="button"
+                  aria-expanded={isActive}
+                  aria-controls={panelId}
+                  onClick={() => select(index)}
+                  onKeyDown={(event) => onRowKeyDown(event, index)}
+                  className={`flex min-h-[72px] w-full cursor-pointer items-center gap-4 rounded-[22px] px-4 py-3 text-left transition-[background-color,box-shadow] duration-300 motion-reduce:transition-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] lg:col-start-1 ${
+                    isActive
+                      ? "lg:bg-white lg:shadow-[0_18px_40px_-26px_rgba(15,23,42,0.45)]"
+                      : `${HOVER}:hover:bg-white/70`
+                  }`}
+                >
+                  <span
+                    aria-hidden="true"
+                    className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[14px] text-white"
+                    style={{ backgroundColor: swatch.base }}
+                  >
+                    <Icon />
+                  </span>
+
+                  <span className="min-w-0 flex-1">
+                    <span className="block text-[19px] leading-tight font-medium tracking-[-0.01em] text-[#0F172A] sm:text-[21px]">
+                      {service.title}
+                    </span>
+                    <span className="mt-0.5 block truncate text-[14px] text-[#475569]">
+                      {service.tag}
+                    </span>
+                  </span>
+
+                  <span
+                    aria-hidden="true"
+                    className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-[rotate,background-color,color] duration-300 motion-reduce:transition-none ${
+                      isActive
+                        ? "rotate-90 bg-[#0F172A] text-white lg:rotate-0"
+                        : "text-[#0F172A]/50"
+                    }`}
+                  >
+                    <Chevron />
+                  </span>
+                </button>
+
+                <div
+                  id={panelId}
+                  role="group"
+                  aria-labelledby={rowId}
+                  style={{ gridRow: "1 / -1" }}
+                  className={`grid lg:col-start-2 lg:grid-rows-[1fr] ${
+                    isActive
+                      ? PANEL_ON
+                      : isDesktopFallback
+                        ? `${PANEL_OFF} lg:grid-rows-[1fr]`
+                        : PANEL_OFF
+                  }`}
+                >
+                  <div className="min-h-0 overflow-hidden lg:h-full lg:overflow-visible">
+                    <div className="px-2 pb-2 lg:h-full lg:p-0">
+                      <article
+                        className={`relative flex flex-col overflow-hidden rounded-[22px] border border-[#0F172A]/10 bg-white p-2 lg:h-full lg:rounded-[28px] lg:p-2.5 ${
+                          open ? WIPE_ON : WIPE_OFF
+                        }`}
+                        style={open && !interacted ? { transitionDelay: "450ms" } : undefined}
+                      >
+                        {/* Visual: your photo if the service has one, otherwise a painted wall */}
+                        <div
+                          className="relative min-h-[170px] flex-1 overflow-hidden rounded-[16px] lg:min-h-[220px] lg:rounded-[20px]"
+                          style={{ backgroundColor: `color-mix(in srgb, ${swatch.base} 14%, white)` }}
+                        >
+                          {media.image ? (
+                            <img data-editor-media data-editor-media-type="image" data-editor-media-overlay="show"
+                              src={media.image}
+                              alt={media.imageAlt ?? ""}
+                              className="absolute inset-0 h-full w-full object-cover"
+                            />
+                          ) : (
+                            <PaintedWall color={swatch.base} id={`${panelId}-rough`} open={open} />
+                          )}
+
+                          <span
+                            aria-hidden="true"
+                            className="absolute top-3 left-3 hidden h-12 w-12 items-center justify-center rounded-[14px] bg-white shadow-[0_10px_22px_-10px_rgba(15,23,42,0.5)] lg:top-4 lg:left-4 lg:flex"
+                            style={{ color: swatch.base }}
+                          >
+                            <Icon />
+                          </span>
+                        </div>
+
+                        {/* Details: what it is, key facts and what to do next */}
+                        <div className="px-3 pt-4 pb-2 lg:px-5 lg:pt-5 lg:pb-3">
+                          <h3 className="hidden text-[clamp(24px,2.3vw,30px)] leading-[1.1] font-medium tracking-[-0.02em] text-[#0F172A] lg:block">
+                            {service.title}
+                          </h3>
+                          <p className="text-[15.5px] leading-[1.6] text-[#475569] lg:mt-2 lg:max-w-[52ch]">
+                            {service.description}
+                          </p>
+
+                          <div className="mt-4 flex flex-wrap items-center justify-between gap-4 border-t border-[#0F172A]/10 pt-4">
+                            {facts.length > 0 && (
+                              <ul className="flex flex-col gap-1.5">
+                                {facts.map((fact) => (
+                                  <li
+                                    key={fact}
+                                    className="flex items-center gap-2 text-[14px] font-medium text-[#0F172A]"
+                                  >
+                                    <span
+                                      className="flex h-5 w-5 items-center justify-center rounded-full text-white"
+                                      style={{ backgroundColor: swatch.base }}
+                                    >
+                                      <CheckIcon />
+                                    </span>
+                                    {fact}
+                                  </li>
+                                ))}
+                              </ul>
+                            )}
+
+                            <a
+                              href={toLestowHref(service.href)}
+                              aria-label={`${QUOTE_LABEL}: ${service.title}`}
+                              className={`group/link inline-flex min-h-[48px] w-full items-center justify-between gap-3 sm:ml-auto sm:w-auto rounded-full bg-[#F97316] pr-2 pl-6 text-[15px] font-medium text-[#0F172A] transition-[background-color,scale] duration-300 ${EASE} motion-reduce:transition-none active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] ${HOVER}:hover:bg-[#FB923C]`}
+                            >
+                              <span>{QUOTE_LABEL}</span>
+                              <span
+                                className={`flex h-8 w-8 items-center justify-center rounded-full bg-[#0F172A] text-white transition-transform duration-300 ${EASE} motion-reduce:transition-none ${HOVER}:group-hover/link:translate-x-0.5`}
+                              >
+                                <Chevron />
+                              </span>
+                            </a>
+                          </div>
+                        </div>
+                      </article>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+(FixcraftServices1 as typeof FixcraftServices1 & { editorFields: readonly string[] }).editorFields = ["eyebrow","headingPrefix","headingHighlight","headingSuffix","description","items","ctaHeading","ctaDescription","ctaButton","ctaButtonHref","ctaSecondaryButton","ctaSecondaryButtonHref"];

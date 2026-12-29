@@ -1,0 +1,14 @@
+{
+  "key": "FixcraftHeader1",
+  "sectionType": "Header",
+  "folder": "header",
+  "name": "FixcraftHeader1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "links",
+    "button",
+    "buttonHref"
+  ],
+  "defaultContent": {}
+}

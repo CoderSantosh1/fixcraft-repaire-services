@@ -1,0 +1,541 @@
+{
+  "sections": {
+    "Header": {
+      "FixcraftHeader1": {
+        "logo": "assets/logo.svg",
+        "image": "assets/logo.svg",
+        "logoImage": "assets/logo.svg",
+        "logoAlt": "FixCraft",
+        "links": [
+          { "href": "/", "name": "Home", "active": true },
+          { "href": "/#about", "name": "About" },
+          { "href": "/#services", "name": "Services" },
+          { "href": "/#gallery", "name": "Gallery" },
+          { "href": "/#testimonial", "name": "Reviews" }
+        ],
+        "button": "Book Repair",
+        "buttonHref": "/#contact"
+      }
+    },
+    "Hero": {
+      "FixcraftHero1": {
+        "backgroundImage": "assets/hero.jpg",
+        "backgroundAlt": "Certified FixCraft technician inspecting HVAC condenser line with precision gauges",
+        "videoPoster": "assets/hero.jpg",
+        "headingLine1": "Fast Reliable",
+        "headingLine2Prefix": "Repairs Made",
+        "headingHighlight": "Right",
+        "descriptionLine1": "Certified home, appliance, and device repair specialists.",
+        "descriptionLine2": "Same-day service, honest upfront pricing.",
+        "primaryButton": "Book a Repair",
+        "primaryButtonHref": "/#contact",
+        "videoButton": "Watch Video",
+        "videoModalTitle": "FixCraft — Fast Reliable Repairs Made Right",
+        "videoModalCloseLabel": "Close video modal",
+        "videoModalDescription": "See how our certified technicians diagnose issues accurately, use genuine parts, and back every repair with a 90-day warranty.",
+        "features": [
+          { "icon": "shield", "line1": "Certified &", "line2": "Background-Checked" },
+          { "icon": "roller", "line1": "Genuine Spare", "line2": "Parts Warranty" },
+          { "icon": "clock", "line1": "Same-Day", "line2": "Doorstep Service" },
+          { "icon": "home", "line1": "90-Day Repair", "line2": "Guarantee" }
+        ]
+      }
+    },
+    "About": {
+      "FixcraftAbout1": {
+        "eyebrow": "About FixCraft",
+        "headingPrefix": "Built on Precision and",
+        "headingHighlight": "Trust",
+        "headingSuffix": "for Every Home",
+        "description": "At FixCraft, we know a broken appliance or faulty circuit disrupts your entire day. For over a decade, our certified technicians have paired accurate diagnostics with genuine replacement parts and clean, punctual doorstep service.",
+        "secondaryDescription": "From kitchen appliances and HVAC systems to electrical panels and smart locks, we explain the issue clearly before turning a single wrench.",
+        "image": "assets/about.jpg",
+        "imageAlt": "FixCraft technician performing precision circuit board soldering repair at a workbench",
+        "experienceNumber": "14+",
+        "experienceLabel": "Years of Repair Excellence",
+        "badgeTitle": "Diagnostic Pro Lab",
+        "badgeSubtitle": "OEM parts & 90-day warranty",
+        "highlights": [
+          {
+            "icon": "palette",
+            "title": "Upfront Flat Diagnostics",
+            "description": "Clear written estimate approved before any repair work starts."
+          },
+          {
+            "icon": "brush",
+            "title": "Clean Toolset Protocol",
+            "description": "Shoe covers, floor mats, and spotless cleanup after every visit."
+          },
+          {
+            "icon": "award",
+            "title": "90-Day Work Warranty",
+            "description": "Every labor and genuine part replacement is covered for 90 days."
+          },
+          {
+            "icon": "sparkles",
+            "title": "Same-Day Dispatch",
+            "description": "Rapid technician arrival windows tailored around your schedule."
+          }
+        ],
+        "stats": [
+          { "label": "Repairs Completed", "value": "8,400+" },
+          { "label": "First-Visit Fix Rate", "value": "96%" },
+          { "label": "Certified Techs", "value": "65+" }
+        ],
+        "primaryButton": "Get a Free Quote",
+        "primaryButtonHref": "/#contact",
+        "secondaryButton": "Explore Services",
+        "secondaryButtonHref": "/#services"
+      }
+    },
+    "Services": {
+      "FixcraftServices1": {
+        "eyebrow": "Our Services",
+        "headingPrefix": "Expert Repair",
+        "headingHighlight": "Solutions",
+        "headingSuffix": "for Every System",
+        "description": "Whether fixing a leaking pipe or restoring a malfunctioning AC unit, our licensed technicians bring the right tools, genuine parts, and clean workmanship.",
+        "ctaHeading": "Not sure which repair service you need?",
+        "ctaDescription": "Book a quick diagnostic visit and receive a clear, itemized quote before any work begins.",
+        "ctaButton": "Get a Free Quote",
+        "ctaButtonHref": "/#contact",
+        "ctaSecondaryButton": "Book a Repair",
+        "ctaSecondaryButtonHref": "/#contact",
+        "items": [
+          {
+            "tag": "Most Popular",
+            "href": "/#contact",
+            "icon": "interior",
+            "image": "assets/service-1.jpg",
+            "imageAlt": "Precision wrenches and repair tools organized in an orange toolbox",
+            "detail": "Same-day visit · Genuine OEM parts",
+            "title": "Appliance Repair",
+            "points": [
+              "Washers, dryers, fridges & ovens",
+              "OEM replacement parts with warranty"
+            ],
+            "featured": true,
+            "linkText": "Book Appliance Repair",
+            "description": "Fast diagnostics and durable repairs for refrigerators, washing machines, dishwashers, ovens, and microwaves across all major brands."
+          },
+          {
+            "tag": "Climate Care",
+            "href": "/#contact",
+            "icon": "exterior",
+            "image": "assets/service-2.jpg",
+            "imageAlt": "HVAC technician servicing outdoor air conditioner unit with gauge manifold",
+            "detail": "2–4 hrs service · Gas & filter check",
+            "title": "AC & HVAC Repair",
+            "points": [
+              "Cooling checks & refrigerant recharge",
+              "Coil cleaning & thermostat tuning"
+            ],
+            "linkText": "Book AC Repair",
+            "description": "Restore peak cooling and airflow with expert compressor repair, leak detection, coil servicing, and smart thermostat calibration."
+          },
+          {
+            "tag": "Safety First",
+            "href": "/#contact",
+            "icon": "commercial",
+            "image": "assets/service-3.jpg",
+            "imageAlt": "Licensed electrician testing breaker panel circuits with digital multimeter",
+            "detail": "Licensed techs · Code-compliant work",
+            "title": "Electrical & Wiring",
+            "points": [
+              "Breaker panels, outlets & lighting",
+              "Short-circuit tracing & load balancing"
+            ],
+            "linkText": "Request Electrician",
+            "description": "Safe, code-compliant troubleshooting for tripping breakers, faulty switches, ceiling fans, surge protection, and home rewiring."
+          },
+          {
+            "tag": "Rapid Response",
+            "href": "/#contact",
+            "icon": "cabinet",
+            "image": "assets/service-4.jpg",
+            "imageAlt": "Chrome kitchen faucet close-up during leak inspection",
+            "detail": "Emergency slots · Leak-free test",
+            "title": "Plumbing & Leak Fix",
+            "points": [
+              "Faucets, valves, drains & water heaters",
+              "Pressure-tested pipe sealing"
+            ],
+            "linkText": "Book Plumber",
+            "description": "Stop drips, clogs, and hidden leaks fast with dependable faucet replacement, pipe repair, drain clearing, and heater servicing."
+          },
+          {
+            "tag": "Micro-Lab",
+            "href": "/#contact",
+            "icon": "color",
+            "image": "assets/service-5.jpg",
+            "imageAlt": "Technician repairing a disassembled smartphone motherboard at workbench",
+            "detail": "Same-day fix · Data-safe repair",
+            "title": "Electronics & Devices",
+            "points": [
+              "Screens, batteries & charging ports",
+              "Board-level micro-soldering diagnostics"
+            ],
+            "linkText": "Repair My Device",
+            "description": "Precision screen, battery, and motherboard repairs for smartphones, tablets, laptops, and home entertainment electronics."
+          },
+          {
+            "tag": "Smart Upgrades",
+            "href": "/#contact",
+            "icon": "texture",
+            "image": "assets/service-6.jpg",
+            "imageAlt": "Technician tightening door lock hardware using cordless drill",
+            "detail": "1–2 hrs install · Clean finish",
+            "title": "Hardware & Smart Locks",
+            "points": [
+              "Door locks, hinges & cabinet alignment",
+              "Smart lock & doorbell setup"
+            ],
+            "linkText": "Book Handyman",
+            "description": "Sturdy door hardware adjustments, hinge repairs, shelf mounting, and seamless smart lock or video doorbell installations."
+          }
+        ]
+      }
+    },
+    "Gallery": {
+      "FixcraftGallery1": {
+        "eyebrow": "Recent Work",
+        "headingPrefix": "Repairs Done",
+        "headingHighlight": "Right",
+        "headingSuffix": "Every Time",
+        "description": "Browse recent residential and commercial repairs completed by our certified crews with genuine parts and spotless cleanup.",
+        "viewProjectLabel": "View Repair",
+        "closeModalLabel": "Close repair preview",
+        "prevModalLabel": "Previous repair",
+        "nextModalLabel": "Next repair",
+        "secondaryButton": "View Full Gallery",
+        "secondaryButtonHref": "/gallery",
+        "items": [
+          {
+            "tag": "Most Popular",
+            "href": "/#contact",
+            "image": "assets/service-1.jpg",
+            "title": "Appliance Repair",
+            "imageAlt": "Appliance repair toolkit ready for home service",
+            "linkText": "Book Appliance Repair",
+            "description": "Fast diagnostics and durable repairs for refrigerators, washing machines, dishwashers, ovens, and microwaves."
+          },
+          {
+            "tag": "Climate Care",
+            "href": "/#contact",
+            "image": "assets/service-2.jpg",
+            "title": "AC & HVAC Repair",
+            "imageAlt": "HVAC technician checking outdoor condenser pressure",
+            "linkText": "Book AC Repair",
+            "description": "Compressor checks, refrigerant recharge, coil cleaning, and thermostat calibration for efficient cooling."
+          },
+          {
+            "tag": "Safety First",
+            "href": "/#contact",
+            "image": "assets/service-3.jpg",
+            "title": "Electrical & Wiring",
+            "imageAlt": "Electrician testing residential breaker box",
+            "linkText": "Request Electrician",
+            "description": "Code-compliant troubleshooting for tripping breakers, outlets, lighting circuits, and surge protection."
+          },
+          {
+            "tag": "Rapid Response",
+            "href": "/#contact",
+            "image": "assets/service-4.jpg",
+            "title": "Plumbing & Leak Fix",
+            "imageAlt": "Dripping chrome faucet before plumbing repair",
+            "linkText": "Book Plumber",
+            "description": "Faucet replacement, pipe sealing, drain clearing, and water heater servicing tested under full pressure."
+          },
+          {
+            "tag": "Micro-Lab",
+            "href": "/#contact",
+            "image": "assets/service-5.jpg",
+            "title": "Electronics & Devices",
+            "imageAlt": "Smartphone motherboard micro-repair",
+            "linkText": "Repair My Device",
+            "description": "Precision screen, battery, and motherboard repairs for smartphones, tablets, and laptops."
+          },
+          {
+            "tag": "Smart Upgrades",
+            "href": "/#contact",
+            "image": "assets/service-6.jpg",
+            "title": "Hardware & Smart Locks",
+            "imageAlt": "Cordless drill installing door lock hardware",
+            "linkText": "Book Handyman",
+            "description": "Door lock replacements, hinge alignments, fixture mounting, and smart security installations."
+          }
+        ]
+      }
+    },
+    "Reviews": {
+      "FixcraftReviews1": {
+        "eyebrow": "Client Reviews",
+        "headingPrefix": "Five-Star Service,",
+        "headingHighlight": "Happy",
+        "headingSuffix": "Homes",
+        "description": "Homeowners and business owners share how fast diagnostics, honest pricing, and spotless cleanup kept their spaces running smoothly.",
+        "rating": {
+          "label": "Average client rating",
+          "outOf": 5,
+          "score": 4.9,
+          "basedOn": "Based on 2,400+ verified repairs",
+          "starsLabel": "out of 5 stars"
+        },
+        "breakdown": [
+          { "stars": 5, "percent": 93 },
+          { "stars": 4, "percent": 5 },
+          { "stars": 3, "percent": 1 },
+          { "stars": 2, "percent": 1 },
+          { "stars": 1, "percent": 0 }
+        ],
+        "nextLabel": "Next review",
+        "prevLabel": "Previous review",
+        "autoplayMs": 6500,
+        "ctaHeading": "Need a repair handled quickly and properly?",
+        "highlights": [
+          { "label": "Repeat & referral clients", "value": "95%" },
+          { "label": "Arrived on schedule", "value": "99%" }
+        ],
+        "selectLabel": "Show review from",
+        "sliderLabel": "Client reviews",
+        "primaryButton": "Get a Free Quote",
+        "ctaDescription": "Schedule a same-day visit and approve your flat estimate before work begins.",
+        "secondaryButton": "View Our Gallery",
+        "primaryButtonHref": "/contact",
+        "secondaryButtonHref": "/gallery",
+        "items": [
+          {
+            "id": "fixcraft-review-1",
+            "date": "November 2026",
+            "name": "Rohan Deshmukh",
+            "role": "Homeowner, Oakridge",
+            "quote": "Our front-load washer stopped spinning right before the weekend. The FixCraft tech arrived in two hours, replaced the worn belt, and left the laundry room spotless.",
+            "rating": 5,
+            "service": "Appliance Repair"
+          },
+          {
+            "id": "fixcraft-review-2",
+            "date": "October 2026",
+            "name": "Emily Carter",
+            "role": "Homeowner, Harbor View",
+            "quote": "Our AC died during a heatwave. FixCraft diagnosed a bad capacitor, refilled the coolant, and had the whole house cool again before dinner with zero surprise fees.",
+            "rating": 5,
+            "service": "AC & HVAC Repair"
+          },
+          {
+            "id": "fixcraft-review-3",
+            "date": "September 2026",
+            "name": "Vikram Mehta",
+            "role": "Cafe Manager, Downtown",
+            "quote": "They traced a tripping breaker that two other contractors missed. Neat wiring, labeled panel, and they worked outside peak service hours so we stayed open.",
+            "rating": 5,
+            "service": "Electrical & Wiring"
+          },
+          {
+            "id": "fixcraft-review-4",
+            "date": "August 2026",
+            "name": "Hannah Kim",
+            "role": "Homeowner, Maple Lane",
+            "quote": "Fixed a stubborn under-sink leak and replaced our kitchen faucet in under an hour. Everything was pressure-tested and explained clearly.",
+            "rating": 5,
+            "service": "Plumbing & Leak Fix"
+          },
+          {
+            "id": "fixcraft-review-5",
+            "date": "July 2026",
+            "name": "Omar Farooq",
+            "role": "Freelance Designer, Crestview",
+            "quote": "Thought my laptop motherboard was dead for good. Their micro-lab replaced a shorted chip the same afternoon and saved every single project file.",
+            "rating": 5,
+            "service": "Electronics & Devices"
+          },
+          {
+            "id": "fixcraft-review-6",
+            "date": "June 2026",
+            "name": "Claire Bennett",
+            "role": "Studio Owner, Market Square",
+            "quote": "Installed two smart deadbolts and aligned our stubborn entry door cleanly. Friendly crew, punctual, and exact to the estimate quoted.",
+            "rating": 4,
+            "service": "Hardware & Smart Locks"
+          }
+        ]
+      }
+    },
+    "FAQ": {
+      "FixcraftFAQ1": {
+        "eyebrow": "Common Questions",
+        "headingPrefix": "Answers Before You",
+        "headingHighlight": "Book",
+        "headingSuffix": "a Visit",
+        "description": "Everything homeowners and business owners ask before scheduling a technician, from diagnostics and parts warranty to turnaround times and pricing.",
+        "supportTitle": "Still have a question?",
+        "supportDescription": "Tell us what needs fixing and a FixCraft coordinator will reply promptly with clear answers.",
+        "supportButton": "Talk to Our Team",
+        "supportButtonHref": "/#contact",
+        "items": [
+          {
+            "id": "fixcraft-faq-same-day",
+            "question": "How quickly can a technician arrive?",
+            "answer": "For most appliance, plumbing, electrical, and AC issues, we offer same-day or next-morning arrival windows. You receive a live confirmation text with your technician's name and arrival time."
+          },
+          {
+            "id": "fixcraft-faq-pricing",
+            "question": "How does your pricing and estimate work?",
+            "answer": "After a quick on-site diagnostic, your technician shares an itemized flat-rate quote covering labor and any required parts. We never start repair work without your clear approval—no hidden charges."
+          },
+          {
+            "id": "fixcraft-faq-warranty",
+            "question": "Do repairs come with a warranty?",
+            "answer": "Yes. Every repair is backed by our 90-day workmanship and genuine parts warranty. If the same issue returns within the warranty window, we come back and make it right at no extra cost."
+          },
+          {
+            "id": "fixcraft-faq-parts",
+            "question": "Do you use genuine replacement parts?",
+            "answer": "Always. Our service vans carry high-quality OEM and manufacturer-approved replacement parts for major brands, allowing us to finish 96% of repairs on the very first visit."
+          },
+          {
+            "id": "fixcraft-faq-safety",
+            "question": "Are your technicians licensed and verified?",
+            "answer": "Every FixCraft technician is background-checked, insured, and certified in their trade. They arrive in uniform, wear shoe covers, and clean the work area before wrapping up."
+          },
+          {
+            "id": "fixcraft-faq-brands",
+            "question": "Which appliance and device brands do you service?",
+            "answer": "We service all major home appliance, HVAC, electrical, and electronics brands including LG, Samsung, Whirlpool, Bosch, Daikin, Carrier, Apple, Dell, and more."
+          },
+          {
+            "id": "fixcraft-faq-commercial",
+            "question": "Do you handle office and commercial maintenance?",
+            "answer": "Absolutely. We support offices, cafes, clinics, and retail spaces with scheduled preventive maintenance as well as evening and weekend emergency repairs."
+          }
+        ]
+      }
+    },
+    "Contact": {
+      "FixcraftContact1": {
+        "eyebrow": "Contact Us",
+        "headingPrefix": "Let's Get It",
+        "headingHighlight": "Fixed",
+        "headingSuffix": "Today",
+        "description": "Tell us what needs repair and your preferred arrival window. Every request gets a fast, personal confirmation from a FixCraft coordinator.",
+        "badge": "Same-day response within 2 hours",
+        "info": [
+          { "href": "tel:+18005550199", "icon": "phone", "label": "Call dispatch", "value": "+1 (800) 555-0199" },
+          { "href": "mailto:support@fixcraft.example", "icon": "mail", "label": "Email us", "value": "support@fixcraft.example" },
+          { "icon": "pin", "label": "Service hub", "value": "410 Foundry Avenue, Unit 12" },
+          { "icon": "clock", "label": "Working hours", "value": "Mon – Sun, 7:00 AM – 9:00 PM" }
+        ],
+        "form": {
+          "title": "Request a Repair Estimate",
+          "subtitle": "Share a few quick details and we will reply with availability and upfront pricing.",
+          "submit": "Book Repair",
+          "sending": "Sending…",
+          "privacyNote": "We only use your details to schedule this service request.",
+          "errors": {
+            "email": "Enter a valid email address.",
+            "submit": "Something went wrong while sending. Please try again.",
+            "required": "This field is required."
+          },
+          "fields": {
+            "name": { "label": "Full name", "placeholder": "Your name" },
+            "email": { "label": "Email address", "placeholder": "you@example.com" },
+            "phone": { "label": "Phone number", "placeholder": "Best callback number" },
+            "service": {
+              "label": "Repair category",
+              "placeholder": "Select a service",
+              "options": [
+                "Appliance Repair",
+                "AC & HVAC Repair",
+                "Electrical & Wiring",
+                "Plumbing & Leak Fix",
+                "Electronics & Devices",
+                "Hardware & Smart Locks"
+              ]
+            },
+            "message": {
+              "label": "Describe the issue",
+              "placeholder": "Brand/model, symptoms noticed, preferred time…"
+            }
+          },
+          "success": {
+            "title": "Thank you, booking received",
+            "button": "Send another request",
+            "description": "A FixCraft coordinator will contact you shortly to confirm your technician slot and diagnostic estimate."
+          }
+        }
+      }
+    },
+    "Footer": {
+      "FixcraftFooter1": {
+        "logo": "assets/logo.svg",
+        "image": "assets/logo.svg",
+        "logoImage": "assets/logo.svg",
+        "logoAlt": "FixCraft",
+        "logoHref": "/",
+        "tagline": "Fast Reliable Repairs Made Right",
+        "description": "Certified home, appliance, electrical, plumbing, and device repairing services backed by a 90-day warranty.",
+        "cta": {
+          "headingPrefix": "Ready to Get Your",
+          "headingHighlight": "Repairs",
+          "headingSuffix": "Done Right?",
+          "description": "Schedule a same-day diagnostic visit and approve your flat estimate upfront.",
+          "primaryButton": "Get a Free Quote",
+          "primaryButtonHref": "/contact",
+          "secondaryButton": "Book a Repair",
+          "secondaryButtonHref": "/book-a-service"
+        },
+        "columns": [
+          {
+            "title": "Quick Links",
+            "links": [
+              { "href": "/", "name": "Home" },
+              { "href": "/#services", "name": "Services" },
+              { "href": "/#gallery", "name": "Gallery" },
+              { "href": "/#testimonial", "name": "Reviews" },
+              { "href": "/#about", "name": "About" },
+              { "href": "/#contact", "name": "Contact" }
+            ]
+          },
+          {
+            "title": "Repair Services",
+            "links": [
+              { "href": "/#services", "name": "Appliance Repair" },
+              { "href": "/#services", "name": "AC & HVAC Repair" },
+              { "href": "/#services", "name": "Electrical & Wiring" },
+              { "href": "/#services", "name": "Plumbing & Leak Fix" },
+              { "href": "/#services", "name": "Electronics & Devices" },
+              { "href": "/#services", "name": "Hardware & Smart Locks" }
+            ]
+          }
+        ],
+        "contactTitle": "Get in Touch",
+        "contact": [
+          { "href": "tel:+18005550199", "icon": "phone", "label": "Call dispatch", "value": "+1 (800) 555-0199" },
+          { "href": "mailto:support@fixcraft.example", "icon": "mail", "label": "Email us", "value": "support@fixcraft.example" },
+          { "icon": "pin", "label": "Service hub", "value": "410 Foundry Avenue, Unit 12" },
+          { "icon": "clock", "label": "Working hours", "value": "Mon – Sun, 7:00 AM – 9:00 PM" }
+        ],
+        "socialTitle": "Follow us",
+        "social": [
+          { "href": "https://www.instagram.com", "icon": "instagram", "name": "Instagram" },
+          { "href": "https://www.facebook.com", "icon": "facebook", "name": "Facebook" },
+          { "href": "https://www.pinterest.com", "icon": "pinterest", "name": "Pinterest" },
+          { "href": "https://www.youtube.com", "icon": "youtube", "name": "YouTube" }
+        ],
+        "bottomBar": {
+          "links": [
+            { "href": "", "name": "" },
+            { "href": "", "name": "" }
+          ],
+          "copyright": "© 2026 FixCraft. All rights reserved.",
+          "poweredBy": {
+            "href": "https://lestow.com",
+            "name": "Lestow",
+            "prefix": "Powered by"
+          },
+          "backToTopLabel": "Back to top"
+        }
+      }
+    }
+  }
+}
